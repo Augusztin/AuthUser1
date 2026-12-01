@@ -80,8 +80,9 @@ namespace AuthApi.Controllers
                 {
                     return NotFound(new { message = "Nincs találat" });
                 }
-
-                return Ok(new { message = "Lekérdezve" });
+                
+                return Ok(role);
+                
             }
             catch (Exception e)
             {
